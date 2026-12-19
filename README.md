@@ -122,6 +122,9 @@ D.E.C. in Computer Science | 2024 – Present
 - Microsoft Azure Fundamentals
 - Google AI Prompting
 - EFI Tuning Fundamentals
+- Claude Academy: Claude 101 (Anthropic)
+- Claude Academy: Claude Code 101 (Anthropic)
+- Claude Academy: Introduction to Claude Cowork (Anthropic)
 
 ---
 
